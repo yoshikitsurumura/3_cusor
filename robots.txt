@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yoshikitsurumura.github.io/akita_online_juku/3_cusor/sitemap.xml
